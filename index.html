@@ -72,7 +72,14 @@ body{background:var(--navy);color:var(--paper);font-family:'Tajawal',system-ui,-
 .item small{display:block;opacity:.62;font-size:12px;margin-top:2px;font-weight:400}
 .item i{flex:1;border-bottom:1px dotted rgba(60,40,20,.4);transform:translateY(-4px)}
 .item span{font-weight:700;color:var(--red);font-size:clamp(14px,3.4vw,17px);white-space:nowrap}
-.footnote{margin-top:auto;font-size:11.5px;opacity:.5;letter-spacing:.06em}
+.footnote{margin-top:auto;font-size:11.5px;opacity:.55;letter-spacing:.04em}
+.price{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.book.closed .leaf:not(:first-child){opacity:0}
+.book.mob .leaf{transform-origin:center top}
+.tea{position:relative;width:min(168px,42vw);height:min(168px,42vw);margin:6px auto 0;border-radius:50%;overflow:hidden;
+  box-shadow:0 10px 24px rgba(60,30,10,.35),0 0 0 3px rgba(120,80,40,.18),inset 0 0 0 1px rgba(255,255,255,.25)}
+.tea canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+.teacap{text-align:center;font-size:11px;opacity:.5;margin-top:8px;letter-spacing:.08em}
 .pageno{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:12px;opacity:.62;letter-spacing:.3em;color:#6b4a2a}
 .coverFace{justify-content:center;align-items:center;text-align:center;background:linear-gradient(160deg,#1b2f45,#0a1622 72%);color:var(--paper)}
 .coverFace h2{font-size:clamp(30px,7.4vw,46px);color:var(--gold-2)}
@@ -152,9 +159,9 @@ body.torch #torchBtn{background:rgba(226,195,104,.94);color:#12202e;border-color
           <h2>المقبلات</h2>
           <div class="rule"></div>
           <div class="items">
-            <div class="item"><div><b>بابا غنوج</b><small>باذنجان مشوي على الفحم، طحينة، كمون</small></div><i></i><span>٤٥ ج</span></div>
-            <div class="item"><div><b>طحينة وسلطة بلدي</b><small>طماطم، خيار، بصل، نعناع</small></div><i></i><span>٣٥ ج</span></div>
-            <div class="item"><div><b>مخلل مشكل</b><small>بيت، مش حامي زيادة</small></div><i></i><span>٢٠ ج</span></div>
+            <div class="item"><div><b>بابا غنوج</b><small>باذنجان مشوي على الفحم، طحينة، كمون</small></div><i></i><span class="price">٦٥</span></div>
+            <div class="item"><div><b>طحينة وسلطة بلدي</b><small>طماطم، خيار، بصل، نعناع</small></div><i></i><span class="price">٤٠</span></div>
+            <div class="item"><div><b>مخلل مشكل</b><small>بيت، مش حامي زيادة</small></div><i></i><span class="price">٢٥</span></div>
           </div>
           <div class="pageno">١</div>
           <div class="shade"></div>
@@ -167,9 +174,9 @@ body.torch #torchBtn{background:rgba(226,195,104,.94);color:#12202e;border-color
           <h2>المشويات</h2>
           <div class="rule"></div>
           <div class="items">
-            <div class="item"><div><b>كباب بلدي</b><small>لحمة مفرومة، بقدونس، بصل</small></div><i></i><span>١٤٠ ج</span></div>
-            <div class="item"><div><b>ريش ضاني</b><small>بتتبيلة البيت، على الفحم</small></div><i></i><span>١٨٠ ج</span></div>
-            <div class="item"><div><b>فراخ مشوية</b><small>نص فرخة، ليمون وثوم</small></div><i></i><span>١١٠ ج</span></div>
+            <div class="item"><div><b>كباب بلدي</b><small>لحمة مفرومة، بقدونس، بصل</small></div><i></i><span class="price">١٤٠</span></div>
+            <div class="item"><div><b>ريش ضاني</b><small>بتتبيلة البيت، على الفحم</small></div><i></i><span class="price">١٨٠</span></div>
+            <div class="item"><div><b>فراخ مشوية</b><small>نص فرخة، ليمون وثوم</small></div><i></i><span class="price">١٢٠</span></div>
           </div>
           <div class="pageno">٢</div>
           <div class="shade"></div>
@@ -179,9 +186,9 @@ body.torch #torchBtn{background:rgba(226,195,104,.94);color:#12202e;border-color
           <h2>بحري</h2>
           <div class="rule"></div>
           <div class="items">
-            <div class="item"><div><b>سمك مشوي</b><small>حسب الصيد، بالليمون والكمون</small></div><i></i><span>٢١٠ ج</span></div>
-            <div class="item"><div><b>جمبري بالثوم</b><small>زيت زيتون، شطة، ليمون</small></div><i></i><span>١٩٠ ج</span></div>
-            <div class="item"><div><b>سبيط مقلي</b><small>دقيق وملح، تقرمش</small></div><i></i><span>١٦٥ ج</span></div>
+            <div class="item"><div><b>سمك مشوي</b><small>حسب الصيد، بالليمون والكمون</small></div><i></i><span class="price">٢١٠</span></div>
+            <div class="item"><div><b>جمبري بالثوم</b><small>زيت زيتون، شطة، ليمون</small></div><i></i><span class="price">١٩٠</span></div>
+            <div class="item"><div><b>سبيط مقلي</b><small>دقيق وملح، تقرمش</small></div><i></i><span class="price">١٦٥</span></div>
           </div>
           <div class="pageno">٣</div>
           <div class="shade"></div>
@@ -194,10 +201,12 @@ body.torch #torchBtn{background:rgba(226,195,104,.94);color:#12202e;border-color
           <h2>الحلو والشاي</h2>
           <div class="rule"></div>
           <div class="items">
-            <div class="item"><div><b>أم علي</b><small>بالقشطة والمكسرات، تتاكل سخنة</small></div><i></i><span>٦٥ ج</span></div>
-            <div class="item"><div><b>شاي بالنعناع</b><small>براد صغير على الترابيزة</small></div><i></i><span>٢٥ ج</span></div>
-            <div class="item nightOnly"><div><b>سحلب ليلي</b><small>بالقرفة والمكسرات — بيظهر في وضع الليل بس</small></div><i></i><span>٥٥ ج</span></div>
+            <div class="item"><div><b>أم علي</b><small>بالقشطة والمكسرات، تتاكل سخنة</small></div><i></i><span class="price">٧٥</span></div>
+            <div class="item"><div><b>شاي بالنعناع</b><small>براد صغير على الترابيزة</small></div><i></i><span class="price">٢٥</span></div>
+            <div class="item nightOnly"><div><b>سحلب ليلي</b><small>بالقرفة والمكسرات — بيظهر في وضع الليل بس</small></div><i></i><span class="price">٦٠</span></div>
           </div>
+          <div class="tea"><canvas id="tea" aria-label="سطح كوباية الشاي، بيترعش مع إيدك"></canvas></div>
+          <div class="teacap">حرّك إيدك على الشاي</div>
           <div class="pageno">٤</div>
           <div class="shade"></div>
         </div>
@@ -278,13 +287,24 @@ body.torch #torchBtn{background:rgba(226,195,104,.94);color:#12202e;border-color
   function easeInOut(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
 
   var bookEl = document.getElementById('book');
+  var isMob = window.innerWidth < 760;
+  if (isMob) bookEl.classList.add('mob');
+  window.addEventListener('resize', function () {
+    isMob = window.innerWidth < 760;
+    bookEl.classList.toggle('mob', isMob);
+  }, { passive: true });
   function render(p) {
+    bookEl.classList.toggle('closed', p < 0.004);
     // الكتاب بيزحف لنص الشاشة وانت بتفتح، عشان الصفحتين يبقوا في النص
-    if (bookEl) bookEl.style.transform = 'translateX(' + (p * 20).toFixed(2) + '%) rotateX(7deg) rotateZ(-.6deg)';
+    bookEl.style.transform = isMob
+      ? 'rotateX(6deg)'
+      : 'translateX(' + (-50 * Math.min(1, p * 2.2)).toFixed(2) + '%) rotateX(7deg) rotateZ(-.6deg)';
     for (var i = 0; i < N; i++) {
       var local = (p - i / N) * N;
       var t = local <= 0 ? 0 : local >= 1 ? 1 : easeInOut(local);
-      leaves[i].style.transform = 'rotateY(' + (-180 * t).toFixed(2) + 'deg)';
+      leaves[i].style.transform = isMob
+        ? 'rotateX(' + (180 * t).toFixed(2) + 'deg)'
+        : 'rotateY(' + (-180 * t).toFixed(2) + 'deg)';
       leaves[i].style.zIndex = String(100 - Math.abs(i - p * N) * 10 | 0);
       var sh = leaves[i].querySelectorAll('.shade');
       for (var k = 0; k < sh.length; k++) {
@@ -340,6 +360,140 @@ body.torch #torchBtn{background:rgba(226,195,104,.94);color:#12202e;border-color
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && on) setTorch(false); });
   paintTorch();
   if (q.get('torch') === '1') setTorch(true);
+
+
+  /* ---------------- الرعشة: سطح الشاي ---------------- */
+  (function () {
+    var cv = document.getElementById('tea');
+    if (!cv) return;
+    var ctx = cv.getContext('2d');
+    var G = weak ? 48 : 72;
+    var dpr = Math.min(window.devicePixelRatio || 1, weak ? 1 : 2);
+    var W = 0, H = 0, running = false, raf = 0, nextIdle = 0;
+    var drops = [];
+    var hf = new Float32Array(G * G);
+    var ov = document.createElement('canvas'); ov.width = ov.height = G;
+    var ovx = ov.getContext('2d');
+    var ovImg = ovx.createImageData(G, G);
+    var tex = null;
+
+    function makeTex(w, h) {
+      var c = document.createElement('canvas'); c.width = w; c.height = h;
+      var g = c.getContext('2d');
+      var R = Math.min(w, h) / 2;
+      var grd = g.createRadialGradient(w * 0.42, h * 0.40, R * 0.08, w * 0.5, h * 0.54, R * 1.06);
+      grd.addColorStop(0, '#c07a2c');
+      grd.addColorStop(0.55, '#a25c18');
+      grd.addColorStop(0.88, '#84470f');
+      grd.addColorStop(1, '#67340a');
+      g.fillStyle = grd; g.beginPath(); g.arc(w / 2, h / 2, R, 0, 6.2832); g.fill();
+      var hi = g.createRadialGradient(w * 0.34, h * 0.30, 1, w * 0.36, h * 0.33, R * 0.8);
+      hi.addColorStop(0, 'rgba(255,233,186,0.20)');
+      hi.addColorStop(0.45, 'rgba(255,214,150,0.05)');
+      hi.addColorStop(1, 'rgba(255,214,150,0)');
+      g.fillStyle = hi; g.beginPath(); g.arc(w / 2, h / 2, R, 0, 6.2832); g.fill();
+      var rim = g.createRadialGradient(w / 2, h / 2, R * 0.70, w / 2, h / 2, R);
+      rim.addColorStop(0, 'rgba(0,0,0,0)');
+      rim.addColorStop(1, 'rgba(40,19,4,0.6)');
+      g.fillStyle = rim; g.beginPath(); g.arc(w / 2, h / 2, R, 0, 6.2832); g.fill();
+      g.strokeStyle = 'rgba(255,232,190,0.35)';
+      g.lineWidth = Math.max(2, w * 0.011);
+      g.beginPath(); g.arc(w / 2, h / 2, R * 0.965, 0, 6.2832); g.stroke();
+      return c;
+    }
+
+    function resize() {
+      var r = cv.getBoundingClientRect();
+      W = Math.max(1, Math.round(r.width * dpr));
+      H = Math.max(1, Math.round(r.height * dpr));
+      cv.width = W; cv.height = H;
+      tex = makeTex(W, H);
+    }
+
+    function field(t) {
+      hf.fill(0);
+      for (var d = drops.length - 1; d >= 0; d--) {
+        var p = drops[d], age = (t - p.t) / 1000;
+        if (age > 3.4) { drops.splice(d, 1); continue; }
+        var decay = Math.exp(-age * 1.35);
+        if (decay < 0.03) continue;
+        var front = age * 0.9;
+        for (var y = 0; y < G; y++) {
+          var ny = y / (G - 1) - p.y;
+          for (var x = 0; x < G; x++) {
+            var nx = x / (G - 1) - p.x;
+            var rr = Math.sqrt(nx * nx + ny * ny);
+            var env = Math.exp(-Math.pow((rr - front) * 6.5, 2));
+            if (env < 0.004) continue;
+            hf[y * G + x] += Math.sin((rr - front) * 30) * env * decay * p.a;
+          }
+        }
+      }
+    }
+
+    function draw(t) {
+      if (!tex) return;
+      field(t);
+      ctx.clearRect(0, 0, W, H);
+      var stepY = 2, half = G >> 2;
+      for (var py = 0; py < H; py += stepY) {
+        var gy = Math.min(G - 1, Math.round(py / H * (G - 1)));
+        var l = hf[gy * G + half], r2 = hf[gy * G + (G - 1 - half)];
+        var dx = Math.max(-1, Math.min(1, (r2 - l) * 2.2)) * W * 0.02;
+        ctx.drawImage(tex, 0, py, W, stepY, dx, py, W, stepY);
+      }
+      var data = ovImg.data, i2 = 0;
+      for (var y2 = 0; y2 < G; y2++) {
+        for (var x2 = 0; x2 < G; x2++) {
+          var xl = hf[y2 * G + Math.max(0, x2 - 1)], xr = hf[y2 * G + Math.min(G - 1, x2 + 1)];
+          var yu = hf[Math.max(0, y2 - 1) * G + x2], yd = hf[Math.min(G - 1, y2 + 1) * G + x2];
+          var lit = -((xr - xl) * 0.6 + (yd - yu) * 0.8) * 260;
+          var al = Math.min(80, Math.abs(lit));
+          if (lit > 0) { data[i2] = 255; data[i2 + 1] = 240; data[i2 + 2] = 203; data[i2 + 3] = al; }
+          else { data[i2] = 88; data[i2 + 1] = 42; data[i2 + 2] = 8; data[i2 + 3] = al * 0.7; }
+          i2 += 4;
+        }
+      }
+      ovx.putImageData(ovImg, 0, 0);
+      if (typeof ctx.filter === 'string') ctx.filter = 'blur(1.7px)';
+      ctx.drawImage(ov, 0, 0, W, H);
+      if (typeof ctx.filter === 'string') ctx.filter = 'none';
+    }
+
+    function add(nx, ny, a) {
+      if (drops.length > 6) drops.shift();
+      drops.push({ x: nx, y: ny, t: performance.now(), a: a });
+    }
+
+    function frame(t) {
+      if (!running) return;
+      draw(t);
+      if (!reduced && t > nextIdle) { nextIdle = t + 2600 + Math.random() * 1600; add(0.25 + Math.random() * 0.5, 0.25 + Math.random() * 0.5, 0.32); }
+      raf = requestAnimationFrame(frame);
+    }
+    function start() { if (running) return; running = true; resize(); nextIdle = performance.now() + 200; add(0.5, 0.5, 0.5); draw(performance.now()); raf = requestAnimationFrame(frame); }
+    function stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
+
+    var lx = 0, ly = 0, has = false;
+    function point(e) {
+      var r = cv.getBoundingClientRect();
+      var nx = (e.clientX - r.left) / r.width, ny = (e.clientY - r.top) / r.height;
+      var d = has ? Math.hypot(nx - lx, ny - ly) : 0;
+      lx = nx; ly = ny; has = true;
+      if (reduced) return;
+      add(nx, ny, Math.min(0.6, 0.14 + d * 3.2));
+    }
+    cv.addEventListener('pointermove', point, { passive: true });
+    cv.addEventListener('pointerdown', point, { passive: true });
+
+    start();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        en.forEach(function (x) { x.isIntersecting ? start() : stop(); });
+      }, { threshold: 0.05 }).observe(cv);
+    }
+    window.addEventListener('resize', function () { resize(); draw(performance.now()); }, { passive: true });
+  })();
 
   /* ---------------- إقلاع ---------------- */
   paintSky(0);
